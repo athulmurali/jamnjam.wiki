@@ -39,7 +39,7 @@ All information can be found on the above link
 
 ***
 
-**2. 45$ **
+#####  2. 45$ 
 
 > ###### Domain : Employment & HR
 
@@ -67,6 +67,46 @@ This app is a solution for  students seeking internships, co-ops and full time j
 
 ######  Data sources : 
 Basic google account integration . (As google emails are really easier  in terms of api access)
+
+
+
+***
+
+
+
+##### 3. Roomies
+
+###### Problem statement : 
+
+House rent is becoming affordable in each and every city.  So we go for shared houses or rooms.
+How many solutions are there for such situation that WORKS actually ?
+
+
+###### Solution:
+Roomies will be complete all in one solution for such cases. 
+- Also, roomies will have an ability to find a roomie for your shared home. Your lease partner may have a need to move out. At those times, you just look at the list of people looking for a room-mate. Either you can join them or they can join you.
+
+- Also, this has got a solution that deals with iOT too. To know, who has checked in to your house, checkIn plugin allows to automatically update who is there and who is not. By this, you can stay away from 'keyless' situations.
+
+
+- For a later release, this will be able to send push notifications to roomies in case you wanna ask others to buy something for you or run out of vegetables(for room mates who live like a family and break borders & barriers)
+
+
+
+###### Taget audience :
+- A person looking for roommates.
+- Students, office goers in temp accommodations.
+
+
+######  Data sources : 
+Basic google account integration . (As google emails are really easier  in terms of api access)
+
+
+
+
+
+
+
 
 
 
