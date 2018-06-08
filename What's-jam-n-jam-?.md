@@ -45,3 +45,9 @@ So all we need are two factors (for the first iteration)
 
 For this app, the social accounts login interfaces will be the only third-party external APIs.
 Other than that all other data sources
+
+
+
+
+
+References : https://www.berklee.edu/about/facts-and-statistics
