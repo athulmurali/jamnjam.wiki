@@ -20,7 +20,12 @@ How to represent aggregation, composition, etc,..
 http://aviadezra.blogspot.com/2009/05/uml-association-aggregation-composition.html
 
 
-Class Diagrams   : 
+
+
+
+***
+
+### Class Diagrams  
 
 
 ![Class diagram](/img/classDiagramV3.png)
@@ -30,7 +35,7 @@ If there is some issue with the above image please find it at
 
 https://github.com/athulmurali/jamnjam/blob/master/img/classDiagramV3.png
 
-Sequnce diagrams : 
+### Sequnce diagrams 
 
 ![Sequence diagram](/img/classDiagramV3.png)
 
@@ -51,32 +56,13 @@ Domain is currently having some issues with DNS. Will be resolved on Monday
 
 ***
 
-#### Class  diagrams
-
-
-
-
-
-
- 
-
-
-
-#### Sequence diagram : 
-
-[Sequence diagram](https://ibb.co/mnBzvJ)
-
-If you are having trouble viewing the above image, you can visit the following link
-[sequence-diagram-link](https://www.lucidchart.com/invitations/accept/e32a4eab-fc0e-4d48-a1ac-eaa49b1593c1)
-
-
 
 ###### Design choices : 
 Bookings is a seperate module. Its api, and everthing will not have any dependency on other services.
 
 ***
 
-**External apis : **
+**External apis**
 
 _As of now, there are some service using them._
 
