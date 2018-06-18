@@ -20,6 +20,9 @@ How to represent aggregation, composition, etc,..
 http://aviadezra.blogspot.com/2009/05/uml-association-aggregation-composition.html
 
 
+Class Diagrams   : 
+[[img/classDiagramV3.png]]
+
 Sequnce diagrams : 
 Based on templates available in Lucid chart.
 
