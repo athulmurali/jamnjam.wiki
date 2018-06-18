@@ -22,9 +22,22 @@ http://aviadezra.blogspot.com/2009/05/uml-association-aggregation-composition.ht
 
 Class Diagrams   : 
 
-![CLASS ](https://github.com/athulmurali/jamnjam/master/img/https://ibb.co/dYized)
+
+![Class diagram](/img/classDiagramV3.png)
+
+
+If there is some issue with the above image please find it at 
+
+https://github.com/athulmurali/jamnjam/blob/master/img/classDiagramV3.png
 
 Sequnce diagrams : 
+
+![Sequence diagram](/img/classDiagramV3.png)
+
+https://github.com/athulmurali/jamnjam/blob/master/img/sequenceDiagramV1.png
+
+
+
 Based on templates available in Lucid chart.
 
 
