@@ -21,7 +21,8 @@ http://aviadezra.blogspot.com/2009/05/uml-association-aggregation-composition.ht
 
 
 Class Diagrams   : 
-[[img/classDiagramV3.png]]
+
+![classDiagram](img/classDiagramV3.png)
 
 Sequnce diagrams : 
 Based on templates available in Lucid chart.
