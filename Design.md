@@ -11,7 +11,8 @@ Domain is currently having some issues with DNS. Will be resolved on Monday
 
 ![Sequence diagram](https://ibb.co/mnBzvJ)
 
-
+If you are having trouble viewing the above image, you can visit the following link
+[sequence-diagram-link](https://www.lucidchart.com/invitations/accept/e32a4eab-fc0e-4d48-a1ac-eaa49b1593c1)
 
 
 
