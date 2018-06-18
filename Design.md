@@ -7,16 +7,31 @@ Domain is currently having some issues with DNS. Will be resolved on Monday
 
 
 
-####Sequence diagram : 
+#### Sequence diagram : 
 
-![Sequence diagram](https://ibb.co/mnBzvJ)
+[Sequence diagram](https://ibb.co/mnBzvJ)
 
 If you are having trouble viewing the above image, you can visit the following link
 [sequence-diagram-link](https://www.lucidchart.com/invitations/accept/e32a4eab-fc0e-4d48-a1ac-eaa49b1593c1)
 
 
+The above diagrams are designed are based on the  conventions are designed based on the following links. 
+As, there are no standard conventions given in the requirement document for this assignment
+
+###### References : 
+
+Overall representation  of Class digaram : 
+
+https://www.youtube.com/watch?v=UI6lqHOVHic
 
 
+How to represent aggregation, composition, etc,..
+
+http://aviadezra.blogspot.com/2009/05/uml-association-aggregation-composition.html
+
+
+Sequnce diagrams : 
+Based on templates available in Lucid chart.
 
 
 
