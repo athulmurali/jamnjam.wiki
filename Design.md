@@ -15,7 +15,13 @@ If you are having trouble viewing the above image, you can visit the following l
 [sequence-diagram-link](https://www.lucidchart.com/invitations/accept/e32a4eab-fc0e-4d48-a1ac-eaa49b1593c1)
 
 
-The above diagrams are designed are based on the  conventions are designed based on the following links. 
+
+***
+
+**Note for graders**
+
+
+The above diagrams are designed are based on the conventions are designed based on the following links. 
 As, there are no standard conventions given in the requirement document for this assignment
 
 ###### References : 
@@ -32,6 +38,25 @@ http://aviadezra.blogspot.com/2009/05/uml-association-aggregation-composition.ht
 
 Sequnce diagrams : 
 Based on templates available in Lucid chart.
+
+
+###### Design choices : 
+Bookings is a seperate module. Its api, and everthing will not have any dependency on other services.
+
+External apis : 
+
+_As of now, there are some service using them._
+
+
+Bookings - will be using a third party service (OPen source)
+Google Calendar - for notifying events
+Soundcloud (may or may not done within the project duration )
+
+
+
+Queries: 
+In case, you need some clairifcation, please feel free to contact me anytime and you know how to find me.
+
 
 
 
