@@ -1,5 +1,7 @@
 
 
+[About JamNJam](https://github.com/athulmurali/jamnjam/wiki/What's-jam-n-jam-%3F)
+
 ***
 
 ## **Note for graders**
@@ -27,6 +29,8 @@ http://aviadezra.blogspot.com/2009/05/uml-association-aggregation-composition.ht
 
 ### Class Diagrams  
 
+The class diagrams explain the models and composition of models.
+
 
 ![Class diagram](/img/classDiagramV3.png)
 
@@ -36,6 +40,9 @@ If there is some issue with the above image please find it at
 https://github.com/athulmurali/jamnjam/blob/master/img/classDiagramV3.png
 
 ### Sequnce diagrams 
+
+The sequence diagram explains the various chains events at different instances and amongst different actors
+
 
 ![Sequence diagram](/img/classDiagramV3.png)
 
