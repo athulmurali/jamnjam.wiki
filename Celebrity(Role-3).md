@@ -1,1 +1,2 @@
-- will be filled shortly
+- This role is under development,  this is for pro users. Not inside the scope of grading. 
+- But still, I am trying it out of my own interest.
