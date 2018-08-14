@@ -7,6 +7,9 @@
 
 
 ***
+First you should be the admin landing page,
+you should be seeing the list of users 
+
 
 - create user : How ?
 
