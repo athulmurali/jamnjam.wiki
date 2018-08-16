@@ -5,4 +5,10 @@ Welcome to the jamnjam wiki!
 - liveLink : https://jamnjam-frontend.herokuapp.com/
 
 
-Fixing HTTPS issue  in heroku :
+
+- front end releases
+https://github.com/athulmurali/jamnjam-front/releases
+
+
+- backend releasees
+https://github.com/athulmurali/jamnjam-backend/releases
