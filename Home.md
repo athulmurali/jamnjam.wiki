@@ -12,3 +12,7 @@ https://github.com/athulmurali/jamnjam-front/releases
 
 - backend releasees
 https://github.com/athulmurali/jamnjam-backend/releases
+
+
+
+- myProfile page with picture : www.athulmurali.com
