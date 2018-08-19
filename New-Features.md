@@ -15,6 +15,14 @@ Click on the 'app' button in the header to redirect to the app
 ### Band members and plays with : 
 - If an artist is a part of a band, and the artist profile is viewed, chips for 'plays with' will be displayed and vice versa for band.
 
+##### search
+In the home screen
+Select the pro option and type a country name to see the top 50artists in that country(non bookable)
+Example India, China , Japan, France
+
+Select the free option and type the zip code to filter
+Example 12345
+Also, this works in combination with the tile filter 
 
 ##### Changes to previous features :
 - Considering the scope of the project, the appointments module have been adapted to the 
